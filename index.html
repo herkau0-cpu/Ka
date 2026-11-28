@@ -238,8 +238,7 @@
                 return;
             }
 
-            // ປ່ຽນເບີ WhatsApp ຂອງເຈົ້າບ່ອນນີ້ (ຮູບແບບ 85620XXXXXXXX)
-            const phone = "85620XXXXXXXX";
+            const phone = "8562097672965";
             const message = `ສະບາຍດີ ຕ້ອງການສັ່ງຊື້ບໍລິການ:\n- ບໍລິການ: ${serviceName}\n- ຈຳນວນ: ${qty}\n- ລິ້ງ: ${link}\n- ${totalText}`;
             const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
             window.open(url, '_blank');
